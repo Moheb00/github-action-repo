@@ -1,10 +1,9 @@
 on:
-  repository_dispatch:
-    types: [incident_report]
+  workflow_dispatch:
 
-jobs:
-  handle-incident:
+jobs:  
+  deploy:
     runs-on: ubuntu-latest
     steps:
-      - name: Print incident details
-        run: echo "Incident reported"
+      - name: DEPLOY APPLICATION
+        run: echo "DEPLOYING THE APPLICATION"
