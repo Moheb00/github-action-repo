@@ -15,4 +15,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: DEPLOY APPLICATION
-        run: echo "DEPLOYING THE APPLICATION"
+        run: echo "DEPLOYING THE APPLICATION TO ${{ inputs.enviroment }}"
